@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Dotnet\\NetCoreMVCApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|c:\\dotnet\\netcoremvcapp\\netcoremvcapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|solutionrelative:netcoremvcapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|c:\\dotnet\\netcoremvcapp\\netcoremvcapp\\views\\shared\\_commonpartialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|solutionrelative:netcoremvcapp\\views\\shared\\_commonpartialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|c:\\dotnet\\netcoremvcapp\\netcoremvcapp\\views\\product\\commoncontent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|solutionrelative:netcoremvcapp\\views\\product\\commoncontent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|c:\\dotnet\\netcoremvcapp\\netcoremvcapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|solutionrelative:netcoremvcapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|c:\\dotnet\\netcoremvcapp\\netcoremvcapp\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|solutionrelative:netcoremvcapp\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|c:\\dotnet\\netcoremvcapp\\netcoremvcapp\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|solutionrelative:netcoremvcapp\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|c:\\dotnet\\netcoremvcapp\\netcoremvcapp\\views\\product\\productstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|solutionrelative:netcoremvcapp\\views\\product\\productstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|c:\\dotnet\\netcoremvcapp\\netcoremvcapp\\views\\home\\mission.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|solutionrelative:netcoremvcapp\\views\\home\\mission.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|c:\\dotnet\\netcoremvcapp\\netcoremvcapp\\views\\home\\vission.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|solutionrelative:netcoremvcapp\\views\\home\\vission.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|c:\\dotnet\\netcoremvcapp\\netcoremvcapp\\views\\product\\pack.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|solutionrelative:netcoremvcapp\\views\\product\\pack.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|c:\\dotnet\\netcoremvcapp\\netcoremvcapp\\views\\register\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|solutionrelative:netcoremvcapp\\views\\register\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|c:\\dotnet\\netcoremvcapp\\netcoremvcapp\\models\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81C0F217-D2FB-4C7B-9751-476FDCC2B2AB}|NetCoreMVCApp\\NetCoreMVCApp.csproj|solutionrelative:netcoremvcapp\\models\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "NetCoreMVCApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "NetCoreMVCApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T09:03:26.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_CommonPartialView.cshtml",
+              "DocumentMoniker": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Shared\\_CommonPartialView.cshtml",
+              "RelativeDocumentMoniker": "NetCoreMVCApp\\Views\\Shared\\_CommonPartialView.cshtml",
+              "ToolTip": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Shared\\_CommonPartialView.cshtml",
+              "RelativeToolTip": "NetCoreMVCApp\\Views\\Shared\\_CommonPartialView.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T09:03:01.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CommonContent.cshtml",
+              "DocumentMoniker": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Product\\CommonContent.cshtml",
+              "RelativeDocumentMoniker": "NetCoreMVCApp\\Views\\Product\\CommonContent.cshtml",
+              "ToolTip": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Product\\CommonContent.cshtml",
+              "RelativeToolTip": "NetCoreMVCApp\\Views\\Product\\CommonContent.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T09:01:03.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "NetCoreMVCApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "NetCoreMVCApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwDEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-21T09:27:39.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "NetCoreMVCApp\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "NetCoreMVCApp\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:12:37.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Controllers\\RegisterController.cs",
+              "RelativeDocumentMoniker": "NetCoreMVCApp\\Controllers\\RegisterController.cs",
+              "ToolTip": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Controllers\\RegisterController.cs",
+              "RelativeToolTip": "NetCoreMVCApp\\Controllers\\RegisterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T10:06:39.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Mission.cshtml",
+              "DocumentMoniker": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Home\\Mission.cshtml",
+              "RelativeDocumentMoniker": "NetCoreMVCApp\\Views\\Home\\Mission.cshtml",
+              "ToolTip": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Home\\Mission.cshtml",
+              "RelativeToolTip": "NetCoreMVCApp\\Views\\Home\\Mission.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T09:06:03.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Vission.cshtml",
+              "DocumentMoniker": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Home\\Vission.cshtml",
+              "RelativeDocumentMoniker": "NetCoreMVCApp\\Views\\Home\\Vission.cshtml",
+              "ToolTip": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Home\\Vission.cshtml",
+              "RelativeToolTip": "NetCoreMVCApp\\Views\\Home\\Vission.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T09:06:30.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductStatus.cshtml",
+              "DocumentMoniker": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Product\\ProductStatus.cshtml",
+              "RelativeDocumentMoniker": "NetCoreMVCApp\\Views\\Product\\ProductStatus.cshtml",
+              "ToolTip": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Product\\ProductStatus.cshtml",
+              "RelativeToolTip": "NetCoreMVCApp\\Views\\Product\\ProductStatus.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T08:38:38.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Pack.cshtml",
+              "DocumentMoniker": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Product\\Pack.cshtml",
+              "RelativeDocumentMoniker": "NetCoreMVCApp\\Views\\Product\\Pack.cshtml",
+              "ToolTip": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Product\\Pack.cshtml",
+              "RelativeToolTip": "NetCoreMVCApp\\Views\\Product\\Pack.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T08:25:02.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Register\\Index.cshtml",
+              "RelativeDocumentMoniker": "NetCoreMVCApp\\Views\\Register\\Index.cshtml",
+              "ToolTip": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Views\\Register\\Index.cshtml",
+              "RelativeToolTip": "NetCoreMVCApp\\Views\\Register\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T12:27:19.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Register.cs",
+              "DocumentMoniker": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Models\\Register.cs",
+              "RelativeDocumentMoniker": "NetCoreMVCApp\\Models\\Register.cs",
+              "ToolTip": "C:\\Dotnet\\NetCoreMVCApp\\NetCoreMVCApp\\Models\\Register.cs",
+              "RelativeToolTip": "NetCoreMVCApp\\Models\\Register.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAywAsAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T10:07:12.493Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
